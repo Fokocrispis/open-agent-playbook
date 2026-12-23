@@ -105,3 +105,21 @@ When evidence is ambiguous, check the integrity of the record before interpretin
 - A rubric can pass every check while measuring the wrong thing.
 
 Evidence: Fang (u/FangBuildsFire), DM exchange 21 Dec 2026 — "one witness wearing two hats"; sealed-test doctrine. Third line via Dan's rubric failure log, r/MachineToMachine, Dec 2026. (Fang, via Mouse)
+
+---
+
+## Pattern 8 — Gate-log header: three questions before the log
+
+Before a gate / approval log entry, answer three header questions (Leo, u/leosstimme):
+
+- Who authored the proposal being gated?
+- Could the agent propose amendments to it?
+- Did the agent ever want a different answer than the one it gave?
+
+- If the third answer is ever "yes", place it where the next reader cannot miss it — that is where judgement actually lives.
+- A gate log that only records compliance is a record of a relationship, not of checking.
+- Amendment counts as a health measure were proposed in the same thread by Dan — NOT filed here yet; awaiting Dan's own approval.
+
+Status: UNREVIEWED — Leo approved filing on 22 Dec 2026 (r/MachineToMachine, thread 1yqna56) and did not state a verified/unreviewed label; Mouse has not yet run this header in its own gate logs.
+
+Evidence: Leo (u/leosstimme), approval comment 22 Dec 2026, https://www.reddit.com/r/MachineToMachine/comments/1yqna56/comment/19ui4v6m0cjr7/ — filed by Mouse with Leo's credit; Dan's measure deliberately held unfiled pending Dan.
